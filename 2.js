@@ -17,7 +17,7 @@ async function prosesSinkronisasi(npm, kelas, isSuccess) {
         console.log(hasil);
     } catch (error) {
         console.log(`${prefix} Log Developer: ` + error.message);
-        throw error;
+        throw error;g
     } finally {
         console.log(`${prefix} [FINALLY] Menutup koneksi soket dan merilis memori...`);
     }
